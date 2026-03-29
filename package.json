@@ -18,7 +18,7 @@
     "react-motion-drawer": "^3.1.0",
     "react-page-scroller": "^1.5.1",
     "react-responsive-carousel": "^3.1.49",
-    "react-scripts": "^3.4.1",
+    "react-scripts": "^5.0.1",
     "react-slick": "^0.24.0"
   },
   "scripts": {
